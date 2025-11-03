@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with SkillHive. We'd love to hear from you!">
+    <title>Contact Us - SkillHive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Contact Information Styles */
+        .contact-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-info {
+            width: 100%;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        
+        .contact-info h2 {
+            font-size: 2.25rem;
+            margin-bottom: 1rem;
+            color: #1e293b;
+        }
+        
+        .contact-subtitle {
+            font-size: 1.25rem;
+            color: #475569;
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            line-height: 1.6;
+        }
+        
+        .contact-card {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 2.5rem;
+        }
+        
+        .contact-method {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 0;
+            padding: 1.5rem;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid #edf2f7;
+        }
+        
+        .contact-method:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border-color: #e2e8f0;
+        }
+        
+        .contact-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+            height: 100%;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-info h2 {
+            color: #2d3748;
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-bottom: 0.75rem;
+        }
+        
+        .contact-info h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 4px;
+            background: #4f46e5;
+            border-radius: 2px;
+        }
+        
+        .contact-subtitle {
+            color: #4a5568;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+        
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            height: 100%;
+        }
+        
+        .contact-method:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .contact-icon-wrapper {
+            margin-right: 1.25rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #f0f4ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #4f46e5;
+            font-size: 1.25rem;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-method:hover .contact-icon {
+            background: #4f46e5;
+            color: white;
+            transform: scale(1.1);
+        }
+        
+        .contact-details h3 {
+            color: #2d3748;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .contact-details p {
+            color: #4a5568;
+            margin: 0.25rem 0;
+            line-height: 1.6;
+        }
+        
+        .contact-link {
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        
+        .contact-link:hover {
+            color: #4338ca;
+            text-decoration: underline;
+        }
+        
+        .response-time, .business-hours {
+            font-size: 0.875rem;
+            color: #718096;
+            display: flex;
+            align-items: center;
+            margin-top: 0.25rem;
+        }
+        
+        .business-hours i {
+            margin-right: 0.5rem;
+            color: #4f46e5;
+        }
+        
+        .office-address {
+            font-style: normal;
+            line-height: 1.6;
+        }
+        
+        .map-link {
+            display: inline-flex;
+            align-items: center;
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 0.75rem;
+            transition: color 0.2s ease;
+        }
+        
+        .map-link i {
+            margin-right: 0.5rem;
+        }
+        
+        .map-link:hover {
+            color: #4338ca;
+            text-decoration: underline;
+        }
+        
+        .social-section {
+            width: 100%;
+            margin-top: 1rem;
+            padding: 2rem 0 0;
+            border-top: 1px solid #edf2f7;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-card {
+                flex-direction: column;
+                gap: 1.5rem;
+                padding: 1.5rem;
+            }
+            
+            .contact-method {
+                min-width: 100%;
+            }
+        }
+        
+        .social-section h3 {
+            color: #2d3748;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            background: #f7fafc;
+            border-radius: 6px;
+            color: #4a5568;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            font-size: 0.9rem;
+        }
+        
+        .social-link i {
+            margin-right: 0.5rem;
+            font-size: 1rem;
+            color: #4f46e5;
+        }
+        
+        .social-link:hover {
+            background: #4f46e5;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .social-link:hover i {
+            color: white;
+        }
+        
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .contact-card {
+                padding: 1.75rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .contact-method {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .contact-icon-wrapper {
+                margin-bottom: 1rem;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+        }
+        
+        /* Enhanced Contact Form Styles */
+        .contact-form-container {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            padding: 3rem;
+            position: relative;
+            overflow: hidden;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .form-header {
+            margin: 0 auto 3rem;
+            max-width: 800px;
+            position: relative;
+        }
+        
+        .form-title {
+            font-size: 2.25rem;
+            color: #1e293b;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .form-header h2 {
+            color: #2d3748;
+            margin-bottom: 0.75rem;
+            font-size: 1.75rem;
+            font-weight: 700;
+        }
+        
+        .form-subtitle {
+            color: #4a5568;
+            margin: 0 auto 2.5rem;
+            max-width: 600px;
+            line-height: 1.7;
+            font-size: 1.25rem;
+            font-weight: 400;
+        }
+        
+        .form-progress {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 2.5rem auto 1.5rem;
+            gap: 0.5rem;
+            max-width: 400px;
+            position: relative;
+        }
+        
+        .progress-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            flex: 1;
+        }
+        
+        .progress-step span {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #e2e8f0;
+            color: #64748b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .progress-step.active span {
+            background: #4f46e5;
+            color: white;
+            border-color: #4f46e5;
+            transform: scale(1.1);
+        }
+        
+        .step-label {
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+            color: #64748b;
+            font-weight: 500;
+            text-align: center;
+            transition: color 0.3s ease;
+        }
+        
+        .progress-step.active .step-label {
+            color: #4f46e5;
+            font-weight: 600;
+        }
+        
+        .progress-connector {
+            flex: 1;
+            height: 2px;
+            background: #e2e8f0;
+            position: relative;
+            max-width: 80px;
+            margin: 0 0.5rem;
+        }
+        
+        .progress-connector::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 0;
+            background: #4f46e5;
+            transition: width 0.3s ease;
+        }
+        
+        .form-step {
+            display: none;
+            animation: fadeIn 0.4s ease;
+            padding: 0 1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .form-step.active {
+            display: block;
+        }
+        
+        .form-group {
+            margin-bottom: 1.75rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .form-group:focus-within {
+            transform: translateY(-2px);
+        }
+        
+        .form-group.floating {
+            position: relative;
+            padding-top: 1.5rem;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 1rem 1.25rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background-color: #f8fafc;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: #4f46e5;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1), 0 2px 8px rgba(79, 70, 229, 0.1);
+            background-color: #fff;
+            transform: translateY(-1px);
+        }
+        
+        .form-group.floating label {
+            position: absolute;
+            left: 1.25rem;
+            top: 1.1rem;
+            color: #94a3b8;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            pointer-events: none;
+            font-size: 0.95rem;
+            background: transparent;
+            padding: 0 0.25rem;
+            transform-origin: left center;
+        }
+        
+        .form-group.floating .form-control:focus + label,
+        .form-group.floating .form-control:not(:placeholder-shown) + label {
+            top: -0.6rem;
+            left: 1rem;
+            font-size: 0.75rem;
+            color: #4f46e5;
+            font-weight: 600;
+            background: white;
+            padding: 0 0.5rem;
+            transform: scale(0.9);
+        }
+        
+        .form-group.floating .form-control::placeholder {
+            color: transparent;
+        }
+        
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2394a3b8' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            padding-right: 2.5rem;
+        }
+        
+        .char-count {
+            text-align: right;
+            font-size: 0.75rem;
+            color: #94a3b8;
+            margin-top: 0.25rem;
+        }
+        
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+        
+        .btn i {
+            margin-left: 0.5rem;
+        }
+        
+        .btn-primary {
+            background-color: #4f46e5;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #4338ca;
+            transform: translateY(-1px);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border-color: #e2e8f0;
+            color: #4f46e5;
+        }
+        
+        .btn-outline:hover {
+            background-color: #f8fafc;
+        }
+        
+        .btn-next:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+        
+        /* FAQ Section Styles */
+        .section-header {
+            margin-bottom: 2.5rem;
+        }
+        
+        .section-subtitle {
+            color: #64748b;
+            margin: 0.5rem auto 2rem;
+            max-width: 600px;
+        }
+        
+        .faq-search {
+            position: relative;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        
+        .faq-search i {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+        }
+        
+        .faq-search input {
+            width: 100%;
+            padding: 0.875rem 1rem 0.875rem 2.75rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+            background-color: #fff;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+        
+        .faq-search input:focus {
+            outline: none;
+            border-color: #4f46e5;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+        }
+        
+        .faq-categories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+        
+        .category-btn {
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            border: 1px solid #e2e8f0;
+            background: #fff;
+            color: #475569;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        
+        .category-btn:hover {
+            border-color: #c7d2fe;
+            color: #4f46e5;
+        }
+        
+        .category-btn.active {
+            background: #4f46e5;
+            border-color: #4f46e5;
+            color: white;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+        }
+        
+        .faq-item {
+            background: #fff;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            padding: 1.25rem 1.5rem;
+            background: none;
+            border: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: #1e293b;
+            transition: all 0.2s ease;
+        }
+        
+        .faq-question:hover {
+            background-color: #f8fafc;
+        }
+        
+        .faq-question .question-text {
+            margin-right: 1rem;
+        }
+        
+        .faq-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            position: relative;
+            flex-shrink: 0;
+        }
+        
+        .faq-icon i {
+            position: absolute;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-icon .fa-plus {
+            opacity: 1;
+            transform: rotate(0deg);
+        }
+        
+        .faq-icon .fa-minus {
+            opacity: 0;
+            transform: rotate(-90deg);
+        }
+        
+        .faq-question[aria-expanded="true"] .fa-plus {
+            opacity: 0;
+            transform: rotate(90deg);
+        }
+        
+        .faq-question[aria-expanded="true"] .fa-minus {
+            opacity: 1;
+            transform: rotate(0deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            border-top: 1px solid transparent;
+        }
+        
+        .faq-answer[aria-hidden="false"] {
+            border-top-color: #f1f5f9;
+        }
+        
+        .answer-content {
+            padding: 0 1.5rem 1.5rem;
+        }
+        
+        .faq-answer p {
+            margin: 0 0 1.25rem;
+            color: #475569;
+            line-height: 1.6;
+        }
+        
+        .helpful-buttons {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            font-size: 0.875rem;
+            color: #64748b;
+        }
+        
+        .helpful-buttons span:first-child {
+            margin-right: 0.5rem;
+        }
+        
+        .helpful-btn {
+            background: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 0.375rem 0.75rem;
+            color: #475569;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            transition: all 0.2s ease;
+        }
+        
+        .helpful-btn i {
+            font-size: 0.9em;
+        }
+        
+        .helpful-btn:hover {
+            background: #e2e8f0;
+        }
+        
+        .helpful-btn[data-helpful="yes"]:hover {
+            color: #10b981;
+            border-color: #a7f3d0;
+            background: #ecfdf5;
+        }
+        
+        .helpful-btn[data-helpful="no"]:hover {
+            color: #ef4444;
+            border-color: #fecaca;
+            background: #fef2f2;
+        }
+        
+        .faq-no-results {
+            text-align: center;
+            padding: 3rem 1.5rem;
+            background: #f8fafc;
+            border-radius: 12px;
+            border: 1px dashed #e2e8f0;
+        }
+        
+        .faq-no-results i {
+            color: #cbd5e1;
+            margin-bottom: 1rem;
+        }
+        
+        .faq-no-results h3 {
+            color: #1e293b;
+            margin: 0.5rem 0;
+        }
+        
+        .faq-no-results p {
+            color: #64748b;
+            margin: 0.5rem 0 0;
+        }
+        
+        .faq-cta {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            border-radius: 12px;
+            padding: 3rem 2rem;
+            color: white;
+            margin-top: 3rem;
+        }
+        
+        .faq-cta h3 {
+            font-size: 1.5rem;
+            margin: 0 0 0.5rem;
+            color: white;
+        }
+        
+        .faq-cta p {
+            margin: 0 0 1.5rem;
+            opacity: 0.9;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .faq-cta .btn {
+            background: white;
+            color: #4f46e5;
+            font-weight: 600;
+            padding: 0.75rem 1.75rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: all 0.2s ease;
+        }
+        
+        .faq-cta .btn i {
+            margin-right: 0.5rem;
+        }
+        
+        .faq-cta .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        @media (max-width: 768px) {
+            .faq-categories {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 0.5rem;
+                margin-left: -1rem;
+                margin-right: -1rem;
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            .faq-categories::-webkit-scrollbar {
+                height: 4px;
+            }
+            
+            .faq-categories::-webkit-scrollbar-thumb {
+                background: #e2e8f0;
+                border-radius: 2px;
+            }
+            
+            .faq-question {
+                padding: 1rem 1.25rem;
+                font-size: 1rem;
+            }
+            
+            .answer-content {
+                padding: 0 1.25rem 1.25rem;
+            }
+            
+            .helpful-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .faq-cta {
+                padding: 2rem 1.5rem;
+                text-align: left;
+            }
+            
+            .faq-cta .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        
+        .form-control.error {
+            border-color: #dc2626;
+        }
+        
+        .form-feedback {
+            display: none;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        .form-feedback i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .success-message i {
+            color: #10b981;
+        }
+        
+        .error-message i {
+            color: #dc2626;
+        }
+        
+        .form-feedback h3 {
+            color: #1e293b;
+            margin: 0.5rem 0;
+        }
+        
+        .form-feedback p {
+            color: #64748b;
+            margin-bottom: 1.5rem;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @media (max-width: 768px) {
+            .contact-form-container {
+                padding: 1.5rem;
+            }
+            
+            .form-actions {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to main content for keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">SkillHive</a>
+                <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active btn btn-outline">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Get in Touch</h1>
+                <p class="lead">Have questions or feedback? We'd love to hear from you!</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <p class="contact-subtitle">We'd love to hear from you! Reach out through any channel below or use our contact form.</p>
+                        
+                        <div class="contact-card">
+                            <div class="contact-method">
+                                <div class="contact-icon-wrapper">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Email Us</h3>
+                                    <p><a href="mailto:hello@skillhive.com" class="contact-link">hello@skillhive.com</a></p>
+                                    <p class="response-time">Average response time: 2 hours</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="contact-icon-wrapper">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Call Us</h3>
+                                    <p><a href="tel:+11234567890" class="contact-link">+1 (123) 456-7890</a></p>
+                                    <p class="business-hours">
+                                        <i class="far fa-clock"></i> Monday - Friday, 9:00 AM - 5:00 PM EST
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-method">
+                                <div class="contact-icon-wrapper">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="contact-details">
+                                    <h3>Our Office</h3>
+                                    <address class="office-address">
+                                        <p>123 Learning Street<br>
+                                        Education City, EC 10101<br>
+                                        United States</p>
+                                        <a href="#map-section" class="map-link">
+                                            <i class="fas fa-map-marked-alt"></i> View on map
+                                        </a>
+                                    </address>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-section">
+                            <h3>Connect With Us</h3>
+                            <div class="social-links">
+                                <a href="#" class="social-link" aria-label="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="#" class="social-link" aria-label="YouTube">
+                                    <i class="fab fa-youtube"></i>
+                                    <span>YouTube</span>
+                                </a>
+                            </div>
+                        </div>
+                        </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <div class="form-header text-center">
+                            <h2 class="form-title">Send Us a Message</h2>
+                            <p class="form-subtitle">Have questions or feedback? We'd love to hear from you!</p>
+                            <div class="form-progress">
+                                <div class="progress-step active" data-step="1">
+                                    <span>1</span>
+                                    <div class="step-label">Your Info</div>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step" data-step="2">
+                                    <span>2</span>
+                                    <div class="step-label">Message</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-step active" data-step="1">
+                                <div class="form-group floating">
+                                    <input type="text" id="name" name="name" class="form-control" placeholder=" " required>
+                                    <label for="name">Full Name <span class="required">*</span></label>
+                                    <div class="error-message"></div>
+                                </div>
+                                
+                                <div class="form-group floating">
+                                    <input type="email" id="email" name="email" class="form-control" placeholder=" " required>
+                                    <label for="email">Email Address <span class="required">*</span></label>
+                                    <div class="error-message"></div>
+                                </div>
+                                
+                                <div class="form-group floating">
+                                    <select id="inquiry-type" name="inquiry-type" class="form-control">
+                                        <option value="">Select an option</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="support">Technical Support</option>
+                                        <option value="partnership">Partnership</option>
+                                        <option value="feedback">Feedback</option>
+                                    </select>
+                                    <label for="inquiry-type">Type of Inquiry</label>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-next" disabled>Next <i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-step" data-step="2">
+                                <div class="form-group floating">
+                                    <input type="text" id="subject" name="subject" class="form-control" placeholder=" ">
+                                    <label for="subject">Subject</label>
+                                </div>
+                                
+                                <div class="form-group floating">
+                                    <textarea id="message" name="message" class="form-control" rows="4" placeholder=" " required></textarea>
+                                    <label for="message">Your Message <span class="required">*</span></label>
+                                    <div class="error-message"></div>
+                                    <div class="char-count"><span>0</span>/500</div>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline btn-prev"><i class="fas fa-arrow-left"></i> Back</button>
+                                    <button type="submit" class="btn btn-primary">
+                                        <span class="btn-text">Send Message</span>
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-feedback">
+                                <div class="success-message">
+                                    <i class="fas fa-check-circle"></i>
+                                    <h3>Message Sent Successfully!</h3>
+                                    <p>Thank you for contacting us. We'll get back to you soon!</p>
+                                    <button type="button" class="btn btn-outline" id="send-another">Send Another Message</button>
+                                </div>
+                                <div class="error-message">
+                                    <i class="fas fa-exclamation-circle"></i>
+                                    <h3>Something went wrong!</h3>
+                                    <p>Please try again later or contact us at <a href="mailto:hello@skillhive.com">hello@skillhive.com</a></p>
+                                    <button type="button" class="btn btn-outline" id="try-again">Try Again</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Can't find what you're looking for? Search our FAQs or contact our support team.</p>
+                    
+                    <div class="faq-search">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="faq-search" placeholder="Search questions..." aria-label="Search FAQs">
+                    </div>
+                </div>
+                
+                <div class="faq-categories">
+                    <button class="category-btn active" data-category="all">All Topics</button>
+                    <button class="category-btn" data-category="account">Account</button>
+                    <button class="category-btn" data-category="billing">Billing</button>
+                    <button class="category-btn" data-category="features">Features</button>
+                    <button class="category-btn" data-category="safety">Safety</button>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item" data-category="account">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+                            <span class="question-text">How do I sign up for SkillHive?</span>
+                            <span class="faq-icon">
+                                <i class="fas fa-plus"></i>
+                                <i class="fas fa-minus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq1">
+                            <div class="answer-content">
+                                <p>Signing up is easy! Click the "Get Started" button in the top right corner of any page, fill out the registration form with your details, and you'll be ready to start connecting with other learners in minutes.</p>
+                                <div class="helpful-buttons">
+                                    <span>Was this helpful?</span>
+                                    <button class="helpful-btn" data-helpful="yes"><i class="far fa-thumbs-up"></i> Yes</button>
+                                    <button class="helpful-btn" data-helpful="no"><i class="far fa-thumbs-down"></i> No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-category="billing">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+                            <span class="question-text">Is there a cost to use SkillHive?</span>
+                            <span class="faq-icon">
+                                <i class="fas fa-plus"></i>
+                                <i class="fas fa-minus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq2">
+                            <div class="answer-content">
+                                <p>We offer both free and premium plans. Our free plan allows you to connect with up to 3 learning partners with basic features. Our Pro plan ($9.99/month) offers unlimited connections, priority support, and additional features. Students with a valid .edu email can access our Student plan at a discounted rate.</p>
+                                <div class="helpful-buttons">
+                                    <span>Was this helpful?</span>
+                                    <button class="helpful-btn" data-helpful="yes"><i class="far fa-thumbs-up"></i> Yes</button>
+                                    <button class="helpful-btn" data-helpful="no"><i class="far fa-thumbs-down"></i> No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-category="features">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+                            <span class="question-text">How do I find someone to learn from?</span>
+                            <span class="faq-icon">
+                                <i class="fas fa-plus"></i>
+                                <i class="fas fa-minus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq3">
+                            <div class="answer-content">
+                                <p>You can browse through our community members using the search and filter options to find someone who teaches the skill you want to learn. Our matching algorithm will also suggest compatible learning partners based on your profile and interests.</p>
+                                <div class="helpful-buttons">
+                                    <span>Was this helpful?</span>
+                                    <button class="helpful-btn" data-helpful="yes"><i class="far fa-thumbs-up"></i> Yes</button>
+                                    <button class="helpful-btn" data-helpful="no"><i class="far fa-thumbs-down"></i> No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-category="safety">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+                            <span class="question-text">Is my personal information secure?</span>
+                            <span class="faq-icon">
+                                <i class="fas fa-plus"></i>
+                                <i class="fas fa-minus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq4">
+                            <div class="answer-content">
+                                <p>Absolutely! We take your privacy and security seriously. All personal information is encrypted, and we never share your data with third parties without your explicit consent. You can review our <a href="#" class="text-link">Privacy Policy</a> for more details.</p>
+                                <div class="helpful-buttons">
+                                    <span>Was this helpful?</span>
+                                    <button class="helpful-btn" data-helpful="yes"><i class="far fa-thumbs-up"></i> Yes</button>
+                                    <button class="helpful-btn" data-helpful="no"><i class="far fa-thumbs-down"></i> No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item" data-category="features">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq5">
+                            <span class="question-text">Can I teach multiple skills?</span>
+                            <span class="faq-icon">
+                                <i class="fas fa-plus"></i>
+                                <i class="fas fa-minus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer" id="faq5">
+                            <div class="answer-content">
+                                <p>Yes! We encourage you to list all the skills you're comfortable teaching. The more skills you offer, the more learning opportunities you'll have to exchange with others. You can update your skills at any time in your profile settings.</p>
+                                <div class="helpful-buttons">
+                                    <span>Was this helpful?</span>
+                                    <button class="helpful-btn" data-helpful="yes"><i class="far fa-thumbs-up"></i> Yes</button>
+                                    <button class="helpful-btn" data-helpful="no"><i class="far fa-thumbs-down"></i> No</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-no-results" style="display: none;">
+                        <i class="fas fa-search fa-2x"></i>
+                        <h3>No results found</h3>
+                        <p>We couldn't find any questions matching your search. Try different keywords or <a href="#contact-form" class="text-link">contact our support team</a>.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-cta text-center">
+                    <h3>Still have questions?</h3>
+                    <p style="color: #ffffff; margin-top: 0.5rem;">Our support team is here to help you with any questions you might have.</p>
+                    <a href="#contact-form" class="btn btn-primary">
+                        <i class="far fa-envelope"></i> Contact Support
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425872426492!3d40.74076987932882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzI2LjgiTiA3NMKwMDAnMDkuNyJX!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    title="Our Location on Google Maps">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <h2>Ready to Join Our Community?</h2>
+                <p>Start your skill exchange journey today and connect with learners worldwide.</p>
+                <a href="#" class="btn btn-primary">Sign Up Now</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>SkillHive</h3>
+                    <p>Empowering students through peer-to-peer learning and skill sharing.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest updates and learning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SkillHive. All rights reserved. <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // FAQ Accordion Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('.faq-icon');
+                    
+                    // Close all other open FAQs
+                    faqQuestions.forEach(q => {
+                        if (q !== this) {
+                            q.setAttribute('aria-expanded', 'false');
+                            q.nextElementSibling.style.maxHeight = null;
+                            q.querySelector('.faq-icon').textContent = '+';
+                        }
+                    });
+                    
+                    // Toggle current FAQ
+                    this.setAttribute('aria-expanded', !isExpanded);
+                    
+                    if (!isExpanded) {
+                        answer.style.maxHeight = answer.scrollHeight + 'px';
+                        icon.textContent = '−';
+                    } else {
+                        answer.style.maxHeight = null;
+                        icon.textContent = '+';
+                    }
+                });
+            });
+            
+            // Smooth scroll to form from FAQ link
+            const formLink = document.querySelector('.text-link');
+            if (formLink) {
+                formLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const form = document.querySelector(this.getAttribute('href'));
+                    form.scrollIntoView({ behavior: 'smooth' });
+                    form.querySelector('input, textarea').focus();
+                });
+            }
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contact-form');
+            const steps = document.querySelectorAll('.form-step');
+            const progressSteps = document.querySelectorAll('.progress-step');
+            const progressConnector = document.querySelector('.progress-connector');
+            const nextButtons = document.querySelectorAll('.btn-next');
+            const prevButtons = document.querySelectorAll('.btn-prev');
+            const sendAnotherBtn = document.getElementById('send-another');
+            const tryAgainBtn = document.getElementById('try-again');
+            const messageTextarea = document.getElementById('message');
+            const charCount = document.querySelector('.char-count span');
+            let currentStep = 1;
+            
+            // Initialize form
+            showStep(1);
+            
+            // Next button click handler
+            nextButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    if (validateStep(currentStep)) {
+                        currentStep++;
+                        showStep(currentStep);
+                        updateProgress();
+                    }
+                });
+            });
+            
+            // Previous button click handler
+            prevButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentStep--;
+                    showStep(currentStep);
+                    updateProgress();
+                });
+            });
+            
+            // Form submission
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                if (validateStep(currentStep)) {
+                    // Simulate form submission
+                    const submitButton = form.querySelector('button[type="submit"]');
+                    const submitText = submitButton.querySelector('.btn-text');
+                    
+                    submitButton.disabled = true;
+                    submitText.textContent = 'Sending...';
+                    
+                    // Simulate API call
+                    setTimeout(() => {
+                        showSuccess();
+                        submitButton.disabled = false;
+                        submitText.textContent = 'Send Message';
+                    }, 1500);
+                }
+            });
+            
+            // Send another message
+            if (sendAnotherBtn) {
+                sendAnotherBtn.addEventListener('click', function() {
+                    form.reset();
+                    currentStep = 1;
+                    showStep(1);
+                    updateProgress();
+                    document.querySelector('.form-feedback').style.display = 'none';
+                    form.style.display = 'block';
+                });
+            }
+            
+            // Try again button
+            if (tryAgainBtn) {
+                tryAgainBtn.addEventListener('click', function() {
+                    document.querySelector('.form-feedback').style.display = 'none';
+                    form.style.display = 'block';
+                });
+            }
+            
+            // Character counter for message
+            if (messageTextarea) {
+                messageTextarea.addEventListener('input', function() {
+                    const maxLength = 500;
+                    const currentLength = this.value.length;
+                    charCount.textContent = currentLength;
+                    
+                    if (currentLength > maxLength) {
+                        this.value = this.value.substring(0, maxLength);
+                        charCount.textContent = maxLength;
+                    }
+                    
+                    // Enable/disable next button based on validation
+                    const nextButton = document.querySelector('.form-step[data-step="2"] .btn-next');
+                    if (nextButton) {
+                        nextButton.disabled = !validateStep(2);
+                    }
+                });
+            }
+            
+            // Input validation on blur
+            const inputs = form.querySelectorAll('input[required], textarea[required]');
+            inputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    validateField(this);
+                    updateNextButton();
+                });
+                
+                // Real-time validation for required fields
+                input.addEventListener('input', function() {
+                    if (this.value.trim() !== '') {
+                        this.classList.remove('error');
+                        const errorElement = this.closest('.form-group').querySelector('.error-message');
+                        if (errorElement) {
+                            errorElement.textContent = '';
+                        }
+                    }
+                    updateNextButton();
+                });
+            });
+            
+            // Show step function
+            function showStep(step) {
+                steps.forEach(stepElement => {
+                    stepElement.classList.remove('active');
+                });
+                
+                const currentStepElement = document.querySelector(`.form-step[data-step="${step}"]`);
+                if (currentStepElement) {
+                    currentStepElement.classList.add('active');
+                }
+                
+                // Update progress steps
+                progressSteps.forEach((progressStep, index) => {
+                    if (index < step) {
+                        progressStep.classList.add('active');
+                    } else {
+                        progressStep.classList.remove('active');
+                    }
+                });
+                
+                // Update progress connector
+                if (progressConnector) {
+                    progressConnector.style.width = step === 2 ? '100%' : '0%';
+                }
+            }
+            
+            // Update progress indicator
+            function updateProgress() {
+                progressSteps.forEach((step, index) => {
+                    if (index < currentStep - 1) {
+                        step.classList.add('completed');
+                    } else if (index === currentStep - 1) {
+                        step.classList.add('active');
+                        step.classList.remove('completed');
+                    } else {
+                        step.classList.remove('active', 'completed');
+                    }
+                });
+            }
+            
+            // Validate current step
+            function validateStep(step) {
+                let isValid = true;
+                const currentStepElement = document.querySelector(`.form-step[data-step="${step}"]`);
+                
+                if (!currentStepElement) return false;
+                
+                const inputs = currentStepElement.querySelectorAll('input[required], textarea[required]');
+                inputs.forEach(input => {
+                    if (!validateField(input)) {
+                        isValid = false;
+                    }
+                });
+                
+                return isValid;
+            }
+            
+            // Validate individual field
+            function validateField(field) {
+                const value = field.value.trim();
+                const formGroup = field.closest('.form-group');
+                const errorElement = formGroup ? formGroup.querySelector('.error-message') : null;
+                
+                if (field.required && value === '') {
+                    if (errorElement) {
+                        errorElement.textContent = 'This field is required';
+                    }
+                    field.classList.add('error');
+                    return false;
+                }
+                
+                if (field.type === 'email' && value !== '') {
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(value)) {
+                        if (errorElement) {
+                            errorElement.textContent = 'Please enter a valid email address';
+                        }
+                        field.classList.add('error');
+                        return false;
+                    }
+                }
+                
+                if (errorElement) {
+                    errorElement.textContent = '';
+                }
+                field.classList.remove('error');
+                return true;
+            }
+            
+            // Update next button state
+            function updateNextButton() {
+                if (currentStep === 1) {
+                    const name = document.getElementById('name').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const nextButton = document.querySelector('.form-step[data-step="1"] .btn-next');
+                    
+                    if (nextButton) {
+                        nextButton.disabled = !(name !== '' && email !== '' && validateEmail(email));
+                    }
+                }
+            }
+            
+            // Email validation helper
+            function validateEmail(email) {
+                const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return re.test(String(email).toLowerCase());
+            }
+            
+            // Show success message
+            function showSuccess() {
+                const formFeedback = document.querySelector('.form-feedback');
+                const successMessage = document.querySelector('.success-message');
+                
+                if (formFeedback && successMessage) {
+                    form.style.display = 'none';
+                    formFeedback.style.display = 'block';
+                    successMessage.style.display = 'block';
+                    document.querySelector('.error-message').style.display = 'none';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
